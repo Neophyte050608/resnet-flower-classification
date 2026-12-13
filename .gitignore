@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local dataset & cached features (reproducible via prepare_data.py and train.py)
+data/
+features.pt
+flip_features.pt
+imagenet_resnet18.pth
+*_head.pth
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
